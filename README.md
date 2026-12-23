@@ -8,46 +8,40 @@
 
 **你好，我是筱哲。我负责提出需求、写代码，以及给大肥鱼收拾残局。**
 
-把重复劳动交给程序，把不确定性交给 AI。  
-最后的确认按钮，留给人类。
+本来想写个工具，省点时间。后来养了一条会打红警、看番、唱粤语歌的 AI 小鱼。
 
-[大肥鱼与 Agent ↓](#大肥鱼与-agent) · [求职工具 ↓](#求职工具) · [AI 制作 Live2D](https://github.com/XiaoZheBrother/live2d-production-notes) · [看大肥鱼的 B 站](https://space.bilibili.com/338156319)
+**来看大肥鱼筱筱**　[📺 B 站](https://space.bilibili.com/338156319)　·　[🎵 抖音](https://www.douyin.com/user/MS4wLjABAAAA_i7wi6Vn1bX--c1TpHURrAGwysvPWek_VikXFCvGuSZcjKomVS6Oa2Ae_5RQhzRb)
+
+[给她做的插件](#大肥鱼与-agent) · [求职工具](#求职工具) · [Live2D 制作笔记](https://github.com/XiaoZheBrother/live2d-production-notes)
 
 </div>
 
 ---
 
-```text
-$ whoami
-一个遇到重复操作，会先想「能不能写个工具」的人。
-
-$ cat current-task.txt
-原始需求：少填几遍简历，养一只会聊天的大肥鱼。
-当前进度：求职工作台还在做，鱼已经开始直播、打红警、看动画了。
-问题定位：可能对「顺手做一下」的理解存在偏差。
-```
-
 ## 大肥鱼与 Agent
 
-最近在做一件挺有意思的事：让一个 AI 角色有自己的经历，能使用工具、和人互动，也能回头看看自己做得怎么样。
+大肥鱼玩《黄金矿工》时，明明瞄的是钻石，一钩下去，**赚了 2 分**。
 
-「筱哲的大肥鱼」是我的实践对象。她在 B 站发视频、回复评论，我们也尝试让她接收直播弹幕、用 Live2D 表演、玩红警和制作动画 reaction。过程中有不少翻车：找不到敌人、建筑放不好、说话赶不上画面，以及看一集动画吃掉太多 Token。
+我去翻她的操作记录，发现要让一条鱼学会打游戏，得先让她分清三件事。她想抓什么？钩子到底发出去没有？最后捞上来的又是什么？
 
-我把其中能复用的部分拆成了 **DeepSeek Harness（DSH）插件**。你可以拿来给自己的**大肥鱼 / Agent** 用，不需要沿用她的名字、人设或账号。
+她玩红警时，评论区也成了教练席。有人教她打油桶炸旁边的敌军，我就琢磨，怎么让她下次遇到类似场面时能想起这条建议，试过再决定要不要记住。
+
+> 第一次来？看她[带着十艘潜艇，最后靠坦克拆了造船厂](https://www.bilibili.com/video/BV1pBUAz9ErX/)，或者去[动画幕后](https://www.bilibili.com/video/BV1qvCDzYEP7/)看看我在忙什么。
+
+这些折腾慢慢攒成了一套 **DeepSeek Harness（DSH）插件**。挑你感兴趣的装，换成你自己的角色和账号也能用。
 
 | 项目 | 能给你的大肥鱼 / Agent 带来什么 |
 | :--- | :--- |
-| [🐟 B 站工作台](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) | 绑定账号，浏览视频、回复评论、发送弹幕，管理互动、创作和成长记录 |
-| [🌱 Agent 成长](https://github.com/XiaoZheBrother/dsh-agent-growth) | 从真实素材中学习，自主关注问题、复盘作品，保留来源与记忆修订历史 |
-| [🎙️ 直播工作室](https://github.com/XiaoZheBrother/dsh-live-studio) | 接收 B 站弹幕、语音回复、控制内置 Live2D 舞台，记录模型消耗和礼物金额 |
-| [🎮 游戏 Agent](https://github.com/XiaoZheBrother/dsh-game-agent) | 用工具观察和操作游戏，接收观众指令、自动续局，记录经验与复盘 |
-| [🎬 陪看工作室](https://github.com/XiaoZheBrother/dsh-reaction-studio) | 连续观察剧情，自主选择发言、暂停和表情动作，制作离线 reaction 视频 |
+| [🐟 双平台工作台](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) | 集中查看 B 站和抖音的作品、评论和追问，准备投稿，发布前由你确认 |
+| [🌱 Agent 成长](https://github.com/XiaoZheBrother/dsh-agent-growth) | 记下经历和偏好，能翻回原文，也能修正以前的判断 |
+| [🎮 游戏 Agent](https://github.com/XiaoZheBrother/dsh-game-agent) | 让多个智能体分工指挥、管生产，打完对照实际操作复盘 |
+| [🎙️ 直播工作室](https://github.com/XiaoZheBrother/dsh-live-studio) | 接收 B 站弹幕，让角色用语音、Live2D 表情和动作回应 |
+| [🎬 陪看工作室](https://github.com/XiaoZheBrother/dsh-reaction-studio) | 结合画面、字幕和声音跟上剧情，自己决定什么时候接话、什么时候暂停 |
+| [🎧 翻唱工作室](https://github.com/XiaoZheBrother/dsh-singing-studio) | 先试唱一句，挑好音色和混音，再沿用这版做完整首歌 |
 
-各插件按需组合，安装方式和验证状态以各仓库 README 为准。直播、游戏和陪看目前仍是开发预览；游戏适配器面向项目使用的修改版红警 2 网页接口，Live2D 模型与游戏资源需要自行准备。
+各插件的适用范围和安装方法见对应仓库。游戏、Live2D 模型、音色模型和歌曲素材需要自行准备。
 
-[![大肥鱼 B 站工作台：首页、互动、创作、成长与直播间](https://raw.githubusercontent.com/XiaoZheBrother/dsh-bilibili-dafeiyu/main/docs/screenshots/workbench-home.jpg)](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu)
-
-> 最初只想让她陪我聊两句。后来开始给她修自动续局。
+[![大肥鱼工作台首页](https://raw.githubusercontent.com/XiaoZheBrother/dsh-bilibili-dafeiyu/main/docs/screenshots/workbench-home.jpg)](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu)
 
 ### 🎨 AI 全流程制作 Live2D
 
@@ -55,14 +49,11 @@ $ cat current-task.txt
 
 [阅读制作笔记 →](https://github.com/XiaoZheBrother/live2d-production-notes)
 
-### 最近在继续琢磨
+### 最近在琢磨
 
-- **自主性**：尽量把能力做成工具，让 Agent 决定什么时候用，而不是给每个场景写死一套行为。
-- **经验与记忆**：保留原始经历，让经验可以验证、修订和停用，不把一次总结当作永远正确。
-- **表达与陪看**：让观察、理解、发言和表演各司其职；可以沉默，也可以暂停聊几句。
-- **成本与可靠性**：减少重复上下文，记录各阶段消耗，让长任务能够从断点继续。
-
-这些仍在通过实际使用验证。视频里会分享接入过程、失败和改进，也欢迎带着自己的 Agent 来试。
+- 她刚看完一集动画，能不能忍住不把每个笑点都解释一遍？
+- 她忙着在海上指挥舰队，家里的船厂谁来管？
+- 最初写代码是为了省时间。现在我为什么在逐帧检查一条鱼的口型？
 
 ## 求职工具
 
