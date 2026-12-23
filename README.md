@@ -5,17 +5,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/intro-dark.svg"><img width="74%" alt="筱哲和大肥鱼的 AI 实验室 · 我是筱哲，一个养鱼的全栈开发者。我给她写工具，她负责用出我没想到的效果。" src="assets/lab/intro-light.svg"></picture><a href="https://space.bilibili.com/338156319"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/bili-dark.svg"><img width="13%" alt="大肥鱼筱筱的哔哩哔哩" src="assets/lab/bili-light.svg"></picture></a><a href="https://www.douyin.com/user/MS4wLjABAAAA_i7wi6Vn1bX--c1TpHURrAGwysvPWek_VikXFCvGuSZcjKomVS6Oa2Ae_5RQhzRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/douyin-dark.svg"><img width="13%" alt="大肥鱼筱筱的抖音" src="assets/lab/douyin-light.svg"></picture></a>
 </p>
 
-<p align="center"><a href="#showroom">看作品</a> 　·　 <a href="#lab">挑插件</a> 　·　 <a href="#jobs">找工作</a></p>
+<p align="center"><a name="showroom"></a><a href="#user-content-showroom">看作品</a> 　·　 <a href="#user-content-lab">挑插件</a> 　·　 <a href="#user-content-jobs">找工作</a></p>
 
-<a name="showroom"></a>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/sec0-dark.svg"><img width="100%" alt="大肥鱼放映室" src="assets/lab/sec0-light.svg"></picture><br>
 <a href="https://www.bilibili.com/video/BV1pBUAz9ErX/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/BV1pBUAz9ErX-dark.svg"><img width="33%" alt="游戏 · 红警苏军第二关" src="assets/lab/BV1pBUAz9ErX-light.svg"></picture></a><a href="https://www.bilibili.com/video/BV1FjCyzpEoH/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/BV1FjCyzpEoH-dark.svg"><img width="33%" alt="动画 · 收手吧肥鱼" src="assets/lab/BV1FjCyzpEoH-light.svg"></picture></a><a href="https://www.bilibili.com/video/BV132kYzuE1s/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/BV132kYzuE1s-dark.svg"><img width="33%" alt="音乐 · 十面埋伏" src="assets/lab/BV132kYzuE1s-light.svg"></picture></a>
 </p>
 
-<p align="center"><a href="https://www.bilibili.com/video/BV1qvCDzYEP7/">看动画幕后 ↗</a>　天台上那场戏，修前修后差在哪？</p>
+<p align="center"><a name="lab"></a><a href="https://www.bilibili.com/video/BV1qvCDzYEP7/">看动画幕后 ↗</a>　天台上那场戏，修前修后差在哪？</p>
 
-<a name="lab"></a>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/sec1-dark.svg"><img width="100%" alt="开源实验室" src="assets/lab/sec1-light.svg"></picture><br>
 <a href="https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/pond-dark.svg"><img width="49%" alt="双平台工作台 · B 站和抖音投稿、互动" src="assets/lab/pond-light.svg"></picture></a><a href="https://github.com/XiaoZheBrother/dsh-agent-growth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/growth-dark.svg"><img width="49%" alt="Agent 成长 · 记录经历，修正经验" src="assets/lab/growth-light.svg"></picture></a><br>
@@ -23,7 +21,7 @@
 <a href="https://github.com/XiaoZheBrother/dsh-reaction-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/watch-dark.svg"><img width="49%" alt="陪看工作室 · 跟着剧情一起看番" src="assets/lab/watch-light.svg"></picture></a><a href="https://github.com/XiaoZheBrother/dsh-singing-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/song-dark.svg"><img width="49%" alt="翻唱工作室 · 从试唱一句到唱完整首" src="assets/lab/song-light.svg"></picture></a>
 </p>
 
-[Live2D 制作笔记 ↗](https://github.com/XiaoZheBrother/live2d-production-notes)　让网页里的角色抬眼看你。
+<a name="jobs"></a>[Live2D 制作笔记 ↗](https://github.com/XiaoZheBrother/live2d-production-notes)　让网页里的角色抬眼看你。
 
 <details>
 <summary>为什么给一条鱼做经验本？</summary>
@@ -38,7 +36,6 @@
 
 </details>
 
-<a name="jobs"></a>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/sec2-dark.svg"><img width="100%" alt="求职工具" src="assets/lab/sec2-light.svg"></picture><br>
 <a href="https://hub.offercontext.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/hub-dark.svg"><img width="33%" alt="OfferContext" src="assets/lab/hub-light.svg"></picture></a><a href="https://chromewebstore.google.com/detail/offercontext-%E6%8A%95%E9%80%92%E5%8A%A9%E6%89%8B/anofdihkabelikheknfacppkenfcnfkd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/apply-dark.svg"><img width="33%" alt="投递助手" src="assets/lab/apply-light.svg"></picture></a><a href="https://github.com/offercontext/offerPilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab/pilot-dark.svg"><img width="33%" alt="OfferPilot" src="assets/lab/pilot-light.svg"></picture></a>
